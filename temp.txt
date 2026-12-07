@@ -1,0 +1,16 @@
+This is the re-creation of PORE.
+
+Page 1 - Welcome Page
+
+The welcome page is the first page users see when coming to the website.
+    It will have a title, such as "PORE" (rename for personal use)
+    Most 
+
+
+    It will have global navigation 
+
+
+
+
+
+Page 2 - 

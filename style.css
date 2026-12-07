@@ -1,0 +1,49 @@
+:root {
+  background-color: tan;
+}
+
+#welcome_section {
+  text-align: center;
+}
+
+#search_section {
+  text-align: center;
+}
+
+#btn_section {
+  margin-top: 10px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+
+  .home_btn {
+    display: flex;
+    flex-direction: column; /* stack icon on top, name below */
+    align-items: center; /* center horizontally */
+    gap: 10px; /* space between icon and name */
+    height: 150px;
+
+    width: 140px;
+    padding: 16px 12px;
+    border: 3px solid #3b2a1a;
+    border-radius: 6px; /* remove for sharp pixel corners */
+    background: #f4ead2;
+    color: #3b2a1a;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+
+  .home_btn img {
+    width: 64px;
+    height: 64px;
+    image-rendering: pixelated; /* keeps pixel art crisp */
+  }
+
+  .home_btn:hover {
+    background: #fff6df;
+  }
+}

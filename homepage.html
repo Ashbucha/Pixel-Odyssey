@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <!-- This file marks the rebuild of PORE -->
+  <head>
+    <title>Pixel Odyssey</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div id="welcome_section">
+      <h1>PORE</h1>
+      <h3>Welcome! We're Glad to Have you!</h3>
+      <p>First Time Visitor?</p>
+      <button id="new_player_btn">Click Me!</button>
+    </div>
+
+    <!--Come back to at later date-->
+    <div id="search_section" hidden>
+      <label>Search:</label>
+      <input type="text" />
+    </div>
+
+    <div id="btn_section">
+      <button type="button" class="home_btn" onclick="runWiki()">
+        <img src="img/wiki.png" />
+        <span>Wiki</span>
+      </button>
+
+      <button type="button" class="home_btn" onclick="runPlayerGuide()">
+        <img src="img/newplayersguide.png" />New Player Guide
+      </button>
+
+      <button type="button" class="home_btn" onclick="runPriceGuide()">
+        <img src="img/priceguide.png" />Price Guide
+      </button>
+
+      <button type="button" class="home_btn">
+        <img src="img/codex.png" />Codex
+      </button>
+
+      <button type="button" class="home_btn">
+        <img src="img/refinecalculator.png" />Refine Calculator
+      </button>
+
+      <button type="button" class="home_btn">
+        <img src="img/potioncalculator.png" />Potion Calculator
+      </button>
+
+      <script>
+        function runWiki() {
+          window.open("https://wiki.pixel-odyssey.app/home", "_blank");
+        }
+
+        function runPlayerGuide() {
+          window.open("https://tinyurl.com/POGuide2026", "_blank");
+        }
+
+        function runPriceGuide() {
+          window.open("https://tinyurl.com/hikaysguide", "_blank");
+        }
+
+        function runCodex() {
+          window.open("", "_blank");
+        }
+
+        function runRefineCalc() {
+          //Working Progress
+          window.open("", "_blank");
+        }
+
+        function runPotionCalc() {
+          //We have
+          window.open("", "_blank");
+        }
+      </script>
+    </div>
+  </body>
+</html>
