@@ -9,9 +9,49 @@
   <body>
     <div id="welcome_section">
       <h1>Welcome to RePORE!</h1>
+      <p id="temp_txt">^Working on new name--open to suggestions^</p>
 
-      <label class="new_player" for="new_player_btn">First Time Visitor?</label>
-      <button class="new_player" id="new_player_btn">Click Me!</button>
+      <p id="visit_lbl">First Time Visitor?</p>
+      <button
+        id="new_player_btn"
+        onclick="document.getElementById('new_player_popup').showModal()"
+      >
+        <strong>Click Me!</strong>
+      </button>
+
+      <!--Click Me! Popup-->
+      <dialog id="new_player_popup">
+        <p>
+          First of all, welcome! We're glad you found your way here. Below
+          you'll find several sections to explore. Here's a quick rundown:
+        </p>
+
+        <ul class="popup_list">
+          <li>
+            <strong>Wiki:</strong> The official Pixel Odyssey wiki.
+            <span class="credit">by Lino</span>
+          </li>
+          <li>
+            <strong>New Player Guide:</strong> New to the game? Start here.
+            <span class="credit">by Pharm</span>
+          </li>
+          <li>
+            <strong>Price Guide:</strong> A rough idea of what items are worth.
+            Prices can vary, so treat it as a guideline.
+            <span class="credit">by Shinji</span>
+          </li>
+          <li><strong>Codex:</strong> Still in the works. Stay tuned!</li>
+          <li>
+            <strong>Refine Calculator:</strong> Plan out refining your gear.
+          </li>
+          <li>
+            <strong>Potion Calculator:</strong> Figure out the best way to stack
+            your potions.
+            <span class="credit">by GlideOfIron</span>
+          </li>
+        </ul>
+        <button onclick="this.closest('dialog').close()">Got it!</button>
+      </dialog>
     </div>
 
     <!--Come back to at later date-->
@@ -34,15 +74,15 @@
         <img src="img/priceguide.png" />Price Guide
       </button>
 
-      <button type="button" class="home_btn">
+      <button type="button" class="home_btn" id="home_btn_wip">
         <img src="img/codex.png" />Codex
       </button>
 
-      <button type="button" class="home_btn">
+      <button type="button" class="home_btn" onclick="runRefineCalc()">
         <img src="img/refinecalculator.png" />Refine Calculator
       </button>
 
-      <button type="button" class="home_btn">
+      <button type="button" class="home_btn" onclick="runPotionCalc()">
         <img src="img/potioncalculator.png" />Potion Calculator
       </button>
 
@@ -59,18 +99,19 @@
           window.open("https://tinyurl.com/hikaysguide", "_blank");
         }
 
+        //Not implemented yet
         function runCodex() {
           window.open("", "_blank");
         }
 
         function runRefineCalc() {
           //Working Progress
-          window.open("", "_blank");
+          window.open("(working_progress)_refiner.html", "_blank");
         }
 
         function runPotionCalc() {
           //We have
-          window.open("", "_blank");
+          window.open("potion-sync-calculator.html", "_blank");
         }
       </script>
     </div>
